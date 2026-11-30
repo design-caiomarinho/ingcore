@@ -1,5 +1,6 @@
 import { useRef, useState, type CSSProperties, type ReactNode } from 'react';
 import { DocumentationPage } from '../components/DocumentationPage';
+import { PreviewFrame } from '../components/PreviewFrame';
 import { TabList } from '../components/TabList';
 import { TabCell } from '../components/TabCell';
 import { Button } from '../components/Button';
@@ -53,7 +54,7 @@ export function Elevation() {
     <Section id="organizacao" title="Como elevação e sombras se organizam">
       <p>Elevação representa a distância visual entre uma superfície e seu plano de fundo. A sombra é um dos recursos que ajudam a comunicar essa distância, junto à posição, à cor e à sobreposição dos elementos.</p>
       <div className="elevation-organization">
-        <article className="elevation-card"><h3>Os valores de base</h3><p>Uma sombra combina deslocamento horizontal e vertical, desfoque, expansão e cor. Os valores da coleção <CodeTag>ref</CodeTag> permitem organizar essas medidas e manter composições consistentes.</p></article>
+        <article className="elevation-card"><h3>Os valores de base</h3><p>Uma sombra combina deslocamento horizontal e vertical, desfoque, expansão e cor. A coleção <CodeTag>ref</CodeTag> organiza essas medidas e permite manter composições consistentes.</p></article>
         <article className="elevation-card"><h3>As referências de elevação</h3><p>A coleção <CodeTag>sys-elevation</CodeTag> reúne os níveis <CodeTag>subtle</CodeTag>, <CodeTag>medium</CodeTag> e <CodeTag>strong</CodeTag>. Cada um referencia medidas da escala primitiva e a cor semântica da sombra.</p></article>
       </div>
       <div className="elevation-text"><h3>Sombra e ordem de sobreposição</h3><p><CodeTag>box-shadow</CodeTag> desenha a sombra, enquanto <CodeTag>z-index</CodeTag> participa da ordem de empilhamento. Aumentar a sombra não coloca um elemento à frente de outro.</p></div>
@@ -61,7 +62,7 @@ export function Elevation() {
     <Section id="explorar" title="Explore as sombras"><ElevationExplorer /></Section>
     <Section id="aplicacao" title="Aplicação nas interfaces">
       <p>Compare os níveis na mesma superfície. A escolha da elevação em cards, menus e outros elementos deve seguir a especificação de cada componente.</p>
-      <div className="elevation-examples">{elevationSemantic.map((token, index) => <article className="elevation-card" key={token.name}><div className="elevation-example-canvas"><div className="elevation-example" style={{boxShadow: elevationShadow(token)} as CSSProperties} /></div><h3>{token.name.charAt(0).toUpperCase() + token.name.slice(1)}</h3><p>{['Uma sombra discreta, com menor distância visual em relação ao fundo.', 'Uma sombra intermediária, com maior presença visual na superfície.', 'Uma sombra mais ampla, com maior separação visual em relação ao fundo.'][index]}</p></article>)}</div>
+      <div className="elevation-examples">{elevationSemantic.map((token, index) => <article className="elevation-card" key={token.name}><PreviewFrame><div className="elevation-example" style={{boxShadow: elevationShadow(token)} as CSSProperties} /></PreviewFrame><h3>{token.name.charAt(0).toUpperCase() + token.name.slice(1)}</h3><p>{['Uma sombra discreta, com menor distância visual em relação ao fundo.', 'Uma sombra intermediária, com maior presença visual na superfície.', 'Uma sombra mais ampla, com maior separação visual em relação ao fundo.'][index]}</p></article>)}</div>
       <div className="elevation-text"><h3>Elevação reforça a hierarquia</h3><p>Use a sombra em conjunto com o espaçamento, a cor e a posição dos elementos. O nível de elevação não define sozinho a função ou o estado de um componente.</p></div>
       <div className="elevation-text"><h3>A cor acompanha o tema</h3><p>A referência <CodeTag>shadow-default</CodeTag> aponta para <CodeTag>palette-alpha-gray-100</CodeTag> em light e <CodeTag>palette-alpha-gray-400</CodeTag> em dark. A prévia mostra a composição em light, mantendo as medidas do DS.</p></div>
     </Section>

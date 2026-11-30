@@ -103,7 +103,7 @@ export function Typography() {
         <p><InlineCode>A tipografia reúne decisões que trabalham em conjunto: família, tamanho, peso, entrelinha e espaçamento entre letras. Os primitivos da coleção ref guardam os valores de referência. A coleção sys-type combina essas referências em papéis para diferentes tipos de texto.</InlineCode></p>
         <div className="type-cards">
           <article className="type-card"><h3>Os valores da tipografia</h3><p>Definem famílias, tamanhos, pesos e espaçamentos que podem ser compartilhados entre estilos.</p></article>
-          <article className="type-card"><h3>O papel de cada texto</h3><p>Organizam os valores em Display, Heading, Body, Label e Caption, com variações conforme a necessidade.</p></article>
+          <article className="type-card"><h3>O papel de cada texto</h3><p>Organizam os valores em Display, Heading, Body, Label e Caption, conforme a função do texto.</p></article>
         </div>
       </div>
       <div className="text-group"><h3>Um estilo é uma combinação de propriedades</h3><p>Heading Medium, por exemplo, combina {recipe('heading/md').family}, tamanho de {recipe('heading/md').size} px, peso {recipe('heading/md').weight}, entrelinha de {recipe('heading/md').height} e espaçamento entre letras de {recipe('heading/md').letterSpacing}. As propriedades são consultadas juntas para preservar a relação entre os textos da interface.</p></div>

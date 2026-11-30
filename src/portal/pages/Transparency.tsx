@@ -82,13 +82,22 @@ export function Transparency() {
   return <DocumentationPage title="Transparência e opacidade" currentItem="Transparência" className="transparency-page" sections={sections} description="Entenda como a transparência combina camadas e como a opacidade altera a presença visual de elementos e conteúdos na interface.">
     <Section id="organizacao" title="Como transparência e opacidade se organizam">
       <p>Transparência permite perceber o que está atrás de uma camada. Opacidade expressa quanto essa camada permanece visível: 0 representa transparência total e 1 representa opacidade total.</p>
-      <div className="transparency-organization"><article className="transparency-card"><h3>As cores com alpha</h3><p>Uma cor pode incluir um canal alpha, que define sua opacidade. Referências como <CodeTag>palette-alpha-gray-400</CodeTag> combinam a cor de base com um valor de alpha disponível no DS.</p></article><article className="transparency-card"><h3>As referências de aplicação</h3><p>Tokens de overlay apontam para cores com transparência e comunicam uma função. Por exemplo, <CodeTag>overlay-neutral-medium</CodeTag> referencia uma cor alpha da escala de cinzas. A coleção <CodeTag>sys-transparent</CodeTag> reúne os aliases de opacidade.</p></article></div>
+      <div className="transparency-organization"><article className="transparency-card"><h3>As cores com alpha</h3><p>O canal alpha define a opacidade de uma cor. Referências como <CodeTag>palette-alpha-gray-400</CodeTag> combinam uma cor de base com um valor de alpha disponível no DS.</p></article><article className="transparency-card"><h3>As referências de aplicação</h3><p>Overlays usam cores com alpha para indicar uma função. <CodeTag>overlay-neutral-medium</CodeTag> é uma referência de cor; <CodeTag>sys-transparent</CodeTag> reúne os aliases de opacidade.</p></article></div>
       <div className="transparency-text"><h3>Cor transparente e opacidade do elemento</h3><p>O alpha de <CodeTag>background-color</CodeTag> afeta o fundo. A propriedade <CodeTag>opacity</CodeTag> afeta a composição visual do elemento inteiro, incluindo texto, bordas e elementos filhos.</p></div>
     </Section>
     <Section id="explorar" title="Explore as referências"><TransparencyExplorer /></Section>
     <Section id="aplicacao" title="Aplicação nas interfaces">
       <p>Escolha a referência conforme o que precisa ficar transparente. Preserve as definições de cor, estado e legibilidade previstas para cada componente.</p>
-      <div className="transparency-organization"><article className="transparency-card"><h3>Transparência no fundo</h3><p>Use uma cor com alpha para permitir que o fundo apareça através da camada, preservando a opacidade do texto e dos demais conteúdos.</p><pre className="code-block"><code>{'background-color: rgba(21, 27, 36, 0.4);'}</code></pre></article><article className="transparency-card"><h3>Opacidade no elemento</h3><p>Use <CodeTag>opacity</CodeTag> quando a composição inteira deve ter sua presença visual reduzida. O texto e os elementos filhos também recebem esse efeito.</p><pre className="code-block"><code>{'opacity: 0.4;'}</code></pre></article></div>
+      <div className="transparency-organization">
+        <div className="transparency-column">
+          <article className="transparency-card"><h3>Transparência no fundo</h3><p>Use uma cor com alpha para permitir que o fundo apareça através da camada, preservando a opacidade do texto e dos demais conteúdos.</p></article>
+          <pre className="code-block"><code>{'background-color: rgba(21, 27, 36, 0.4);'}</code></pre>
+        </div>
+        <div className="transparency-column">
+          <article className="transparency-card"><h3>Opacidade no elemento</h3><p>Use <CodeTag>opacity</CodeTag> quando a composição inteira deve ter sua presença visual reduzida. O texto e os elementos filhos também recebem esse efeito.</p></article>
+          <pre className="code-block"><code>{'opacity: 0.4;'}</code></pre>
+        </div>
+      </div>
       <div className="transparency-text"><h3>O resultado depende do fundo</h3><p>Uma cor transparente se mistura com a superfície atrás dela. Verifique o contraste no contexto de uso e consulte as referências semânticas para cada tema.</p></div>
     </Section>
   </DocumentationPage>;

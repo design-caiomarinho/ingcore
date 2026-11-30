@@ -1,0 +1,31 @@
+// Somente as amostras do DS usam estas receitas; não altera .button do portal.
+.ds-button {
+  position: relative; display: inline-flex; align-items: center; justify-content: center; gap: 0;
+  box-sizing: border-box; height: var(--ingcore-button-height); padding: 0 var(--ingcore-button-padding);
+  border: 1px solid var(--ingcore-button-default-border); border-radius: var(--ingcore-button-radius);
+  font: 500 14px/1 'Inter', sans-serif; letter-spacing: 0; white-space: nowrap; cursor: pointer;
+  background: var(--ingcore-button-default-bg); color: var(--ingcore-button-default-color);
+  transition: background-color 300ms ease-in-out, border-color 300ms ease-in-out, color 300ms ease-in-out;
+  &[data-with-icon] { padding-left: calc(var(--ingcore-button-padding) + 24px); }
+  &[data-with-icon][data-icon-position='right'] { padding-left: var(--ingcore-button-padding); padding-right: calc(var(--ingcore-button-padding) + 24px); }
+  &[data-icon-only] { width: var(--ingcore-button-height); padding: 0; }
+  &[data-animated] { transition: width 300ms ease-in-out, height 300ms ease-in-out, padding 300ms ease-in-out, border-radius 300ms ease-in-out, background-color 300ms ease-in-out, border-color 300ms ease-in-out, color 300ms ease-in-out; }
+  .ds-button-label { min-width: 0; transition: opacity 300ms ease-in-out, transform 300ms ease-in-out; }
+  &[data-icon-only] .ds-button-label { width: 0; overflow: hidden; opacity: 0; transform: scale(0.96); }
+  &[data-with-icon][data-icon-position='right'] .ds-button-icon { left: calc(100% - var(--ingcore-button-padding) - 16px); }
+  &[data-icon-only] .ds-button-icon { left: calc(50% - 8px); }
+  &::after { content: ''; position: absolute; inset: -4px; border: 1px solid #395ABF; border-radius: calc(var(--ingcore-button-radius) + 4px); pointer-events: none; opacity: 0; transition: opacity 300ms ease-in-out, border-radius 300ms ease-in-out; }
+  &:focus-visible { outline: none; }
+  &:focus-visible::after, &[data-state='Focus']::after { opacity: 1; }
+  &[data-state='Hover'] { background: var(--ingcore-button-hover-bg); color: var(--ingcore-button-hover-color); border-color: var(--ingcore-button-hover-border); }
+  &:active:not(:disabled), &[data-state='Pressed'] { background: var(--ingcore-button-pressed-bg); color: var(--ingcore-button-pressed-color); border-color: var(--ingcore-button-pressed-border); }
+  &:disabled { cursor: not-allowed; background: var(--ingcore-button-disabled-bg); color: var(--ingcore-button-disabled-color); border-color: var(--ingcore-button-disabled-border); }
+  .ds-button-icon { position: absolute; left: var(--ingcore-button-padding); top: calc(50% - 8px); display: block; width: 16px; height: 16px; background: currentColor; mask-size: contain; mask-position: center; mask-repeat: no-repeat; opacity: 0; transform: scale(0.8); transition: left 300ms ease-in-out, opacity 300ms ease-in-out, transform 300ms ease-in-out; }
+  .ds-button-icon[data-visible] { opacity: 1; transform: scale(1); }
+}
+@media (hover: hover) and (pointer: fine) {
+  .ds-button:not([data-state]):hover:not(:disabled) { background: var(--ingcore-button-hover-bg); color: var(--ingcore-button-hover-color); border-color: var(--ingcore-button-hover-border); }
+  .ds-button:not([data-state]):active:not(:disabled) { background: var(--ingcore-button-pressed-bg); color: var(--ingcore-button-pressed-color); border-color: var(--ingcore-button-pressed-border); }
+}
+@media (prefers-reduced-motion: reduce) { .ds-button, .ds-button[data-animated], .ds-button::after, .ds-button .ds-button-icon, .ds-button .ds-button-label { transition: none; } }
+@media (forced-colors: active) { .ds-button { border-color: ButtonText; } .ds-button::after { border-color: Highlight; } }

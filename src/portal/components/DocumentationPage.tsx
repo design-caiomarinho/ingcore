@@ -8,6 +8,7 @@ import '../styles/page-sections.scss';
 
 type Props = {
   title: string;
+  category?: string;
   description: string;
   currentItem: string;
   className: string;
@@ -16,7 +17,7 @@ type Props = {
 };
 
 /** Estrutura e navegação compartilhadas pelas páginas de fundamentos. */
-export function DocumentationPage({title, description, currentItem, className, sections, children}: Props) {
+export function DocumentationPage({title, category = 'FUNDAMENTOS', description, currentItem, className, sections, children}: Props) {
   const sectionIds = sections.flatMap(section => section.target ? [section.target] : []);
   const submenu = useRef<HTMLElement>(null);
   const floatingSubmenu = useRef<HTMLElement>(null);
@@ -228,7 +229,7 @@ export function DocumentationPage({title, description, currentItem, className, s
     <MobileSections sections={sections} current={currentSection} menuOpen={navbar.menuOpen} onNavigate={navigateToSection} />
     <main className="page-content" id="conteudo" ref={main}>
       <header className="overview-section">
-        <p className="overview-label"><span aria-hidden="true" />FUNDAMENTOS</p>
+        <p className="overview-label"><span aria-hidden="true" />{category}</p>
         <div><h1>{title}</h1><p className="overview-description">{description}</p></div>
       </header>
       <nav className="sections-bar" aria-label="Seções da página" ref={submenu}

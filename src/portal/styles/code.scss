@@ -1,10 +1,14 @@
 @use './typography' as type;
 
-// A família aprovada é Roboto Mono. O fallback mantém o texto monoespaçado
-// enquanto a fonte não estiver instalada ou empacotada localmente.
+// A família aprovada é Roboto Mono, com fallback monoespaçado.
 .portal-theme {
   .code-text, .code-block { @include type.text('code-md-medium'); }
-  .code-block { margin: 0; white-space: pre; overflow-x: auto; }
+  .code-block {
+    margin: 0; width: 100%; min-width: 0; max-width: 100%; padding: 24px;
+    white-space: pre; overflow-x: auto;
+    border: 1px solid var(--sys-color-border-primary); border-radius: 8px;
+    background: var(--sys-color-surface-strong); color: var(--sys-color-content-secondary);
+  }
   .code-block code { font: inherit; letter-spacing: inherit; }
   .code-tag {
     @include type.text('code-md-medium');
@@ -14,4 +18,24 @@
     white-space: normal; overflow-wrap: anywhere;
     -webkit-box-decoration-break: clone; box-decoration-break: clone;
   }
+  .button.code-copy {
+    width: 32px; min-width: 32px;
+    background: transparent; color: var(--sys-color-content-secondary);
+    transition: background-color 300ms ease-in-out, color 300ms ease-in-out;
+    &[data-copied]:not(:disabled) { background: var(--sys-color-surface-empashis); color: var(--sys-color-content-primary); }
+    &:focus-visible { outline-color: var(--sys-color-content-secondary); }
+    &:active:not(:disabled) { background: var(--sys-color-border-secondary); color: var(--sys-color-content-primary); }
+    &:disabled { color: var(--sys-color-content-on-disabled); background: transparent; cursor: not-allowed; }
+  }
+  .code-copy-icons { position: relative; display: block; width: 16px; height: 16px; }
+  .code-copy-icon { position: absolute; inset: 0; display: block; width: 16px; height: 16px; background: currentColor; mask-position: center; mask-size: contain; mask-repeat: no-repeat; opacity: 0; transform: translateY(2px) scale(0.8); transition: opacity 300ms ease-in-out, transform 300ms ease-in-out; }
+  .code-copy-icon[data-visible] { opacity: 1; transform: translateY(0) scale(1); }
 }
+@media (any-hover: hover) and (any-pointer: fine) {
+  html:not([data-pointer-type='touch']):not([data-pointer-type='pen']) .portal-theme .button.code-copy:hover:not(:disabled) {
+    background: var(--sys-color-surface-empashis); color: var(--sys-color-content-primary);
+    &:active { background: var(--sys-color-border-secondary); }
+  }
+}
+@media (prefers-reduced-motion: reduce) { .portal-theme .button.code-copy, .portal-theme .code-copy-icon { transition: none; } }
+@media (forced-colors: active) { .portal-theme .button.code-copy:focus-visible { outline-color: Highlight; } }

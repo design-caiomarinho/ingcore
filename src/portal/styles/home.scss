@@ -147,8 +147,8 @@ $layout-gap: 16px;
   display: grid; grid-template-rows: subgrid; grid-row: span 3; row-gap: 8px; align-items: start;
   > div { display: contents; }
   > .text-link { margin-top: 24px; justify-self: start; }
-  // Os 8 px de margem somam-se ao gap de 8 px: título → descrição = 16 px.
-  h3 { @include type.text('heading-sm'); margin-bottom: 8px; }
+  // Título e descrição compartilham o espaçamento de 8 px das demais telas.
+  h3 { @include type.text('heading-sm'); }
   p { @include type.text('body-md-regular'); color: var(--sys-color-content-secondary); }
 }
 .updates-container { padding: 24px; }

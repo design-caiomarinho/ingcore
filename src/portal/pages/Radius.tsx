@@ -1,5 +1,6 @@
 import { useRef, useState, type CSSProperties, type ReactNode } from 'react';
 import { DocumentationPage } from '../components/DocumentationPage';
+import { PreviewFrame } from '../components/PreviewFrame';
 import { TabList } from '../components/TabList';
 import { TabCell } from '../components/TabCell';
 import { Button } from '../components/Button';
@@ -48,9 +49,9 @@ export function Radius() {
     <Section id="aplicacao" title="Aplicação nas interfaces">
       <p>O mesmo valor pode produzir formas diferentes conforme a largura e a altura do elemento. Compare a escala e preserve as definições do componente ao aplicar um token.</p>
       <div className="radius-examples">
-        <article className="radius-card"><div className="radius-example" style={{borderRadius: 0}}><i /></div><h3>Sem arredondamento</h3><p>Mantém os cantos retos e preserva a forma angular do elemento.</p></article>
-        <article className="radius-card"><div className="radius-example" style={{borderRadius: 8}}><i /></div><h3>Curvatura intermediária</h3><p>Suaviza os cantos e mantém o contorno retangular do elemento.</p></article>
-        <article className="radius-card"><div className="radius-example" style={{borderRadius: 999}}><i /></div><h3>Arredondamento máximo</h3><p>Arredonda as extremidades e cria uma forma alongada de cápsula.</p></article>
+        <article className="radius-card"><PreviewFrame><div className="radius-example" style={{borderRadius: 0}}><i /></div></PreviewFrame><h3>Sem arredondamento</h3><p>Mantém os cantos retos e preserva a forma angular do elemento.</p></article>
+        <article className="radius-card"><PreviewFrame><div className="radius-example" style={{borderRadius: 8}}><i /></div></PreviewFrame><h3>Curvatura intermediária</h3><p>Suaviza os cantos e mantém o contorno retangular do elemento.</p></article>
+        <article className="radius-card"><PreviewFrame><div className="radius-example" style={{borderRadius: 999}}><i /></div></PreviewFrame><h3>Arredondamento máximo</h3><p>Arredonda as extremidades e cria uma forma alongada de cápsula.</p></article>
       </div>
       <div className="radius-text"><h3>Full não significa uma dimensão fixa</h3><p>No IngCore, <CodeTag>full</CodeTag> referencia <CodeTag>radius-max</CodeTag>, de 999 px. A curvatura efetiva é limitada pelas dimensões da forma: um quadrado pode se tornar circular, enquanto um retângulo alongado assume formato de cápsula.</p></div>
       <div className="radius-text"><h3>Consistência entre elementos</h3><p>Use a especificação do componente como referência para escolher o token. Não associe automaticamente um tamanho como <CodeTag>sm</CodeTag> a um tipo de controle: esse mapeamento precisa estar documentado no próprio componente.</p></div>

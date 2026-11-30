@@ -1,5 +1,6 @@
 import { useRef, useState, type CSSProperties, type ReactNode } from 'react';
 import { DocumentationPage } from '../components/DocumentationPage';
+import { PreviewFrame } from '../components/PreviewFrame';
 import { TabList } from '../components/TabList';
 import { TabCell } from '../components/TabCell';
 import { Button } from '../components/Button';
@@ -61,15 +62,15 @@ export function Border() {
     <Section id="organizacao" title="Como as bordas se organizam">
       <p>Uma borda combina espessura, estilo e cor. Os tokens de <CodeTag>stroke</CodeTag> do IngCore definem a espessura; a cor deve ser consultada nos tokens de cores e o estilo deve seguir a especificação do componente.</p>
       <div className="border-organization">
-        <article className="border-card"><h3>A escala de espessuras</h3><p>Tokens como <CodeTag>border-width-1</CodeTag> guardam valores concretos. Neste caso, 1 px. A coleção <CodeTag>ref</CodeTag> contém cinco medidas: 0, 1, 2, 4 e 8 px.</p></article>
-        <article className="border-card"><h3>Os aliases do sistema</h3><p>Nomes como <CodeTag>subtle</CodeTag> referenciam a escala primitiva. No DS atual, <CodeTag>subtle</CodeTag> → <CodeTag>border-width-1</CodeTag> → 1 px. O componente define qual alias utilizar.</p></article>
+        <article className="border-card"><h3>A escala de espessuras</h3><p>A coleção <CodeTag>ref</CodeTag> reúne as medidas 0, 1, 2, 4 e 8 px. O token <CodeTag>border-width-1</CodeTag> representa o valor de 1 px.</p></article>
+        <article className="border-card"><h3>Os aliases do sistema</h3><p>O alias <CodeTag>subtle</CodeTag> aponta para <CodeTag>border-width-1</CodeTag>, de 1 px. A escolha do alias segue a definição do componente.</p></article>
       </div>
       <div className="border-text"><h3>Espessura não define o estado</h3><p>Um token como <CodeTag>strong</CodeTag> indica uma espessura de 4 px. Seu nome, por si só, não determina foco, seleção, erro ou outro estado de interação.</p></div>
     </Section>
     <Section id="explorar" title="Explore os tokens"><BorderExplorer /></Section>
     <Section id="aplicacao" title="Aplicação nas interfaces">
       <p>Compare os níveis de espessura no mesmo contexto. A aplicação de cada nível em campos, cards e outros elementos deve seguir as definições do componente.</p>
-      <div className="border-examples">{strokeSemantic.slice(1).map((token, index) => <article className="border-card" key={token.name}><div className="border-example" style={{ borderWidth: token.value }} aria-hidden="true" /><h3>{token.name.charAt(0).toUpperCase() + token.name.slice(1)}</h3><p>{descriptions[index]}</p></article>)}</div>
+      <div className="border-examples">{strokeSemantic.slice(1).map((token, index) => <article className="border-card" key={token.name}><PreviewFrame><div className="border-example" style={{ borderWidth: token.value }} aria-hidden="true" /></PreviewFrame><h3>{token.name.charAt(0).toUpperCase() + token.name.slice(1)}</h3><p>{descriptions[index]}</p></article>)}</div>
       <div className="border-text"><h3>Espessura e cor trabalham juntas</h3><p>Uma borda mais espessa não substitui a escolha de uma cor adequada ao fundo. Consulte a documentação de Cores para selecionar os tokens semânticos de borda previstos no sistema.</p></div>
       <div className="border-text"><h3>Foco tem sua própria definição</h3><p>O indicador de foco deve seguir os tokens e as regras de foco do DS. Não associe automaticamente <CodeTag>medium</CodeTag> ou <CodeTag>strong</CodeTag> à navegação por teclado.</p></div>
       <div className="border-text"><h3>Espessura zero</h3><p><CodeTag>none</CodeTag> referencia <CodeTag>border-width-0</CodeTag>, de 0 px. Na prévia, esse token remove o contorno visível e mantém o espaço do conteúdo para facilitar a comparação.</p></div>

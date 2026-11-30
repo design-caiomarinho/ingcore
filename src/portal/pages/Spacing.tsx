@@ -79,8 +79,8 @@ export function Spacing() {
     <SpacingSection id="organizacao" title="Como o espaçamento se organiza">
       <div className="content-group"><p>Espaçamento é a distância que separa elementos ou cria respiro dentro de um contêiner. Uma escala compartilhada ajuda a manter um ritmo visual e a reconhecer quais conteúdos pertencem ao mesmo grupo.</p>
         <div className="spacing-cards spacing-organization">
-          <div className="spacing-card-flow"><article className="spacing-card"><h3>Uma escala de referência</h3><p>A escala numérica parte de zero e cresce em passos de 4 px, até 80 px.<br />O número do token representa uma posição na escala.</p></article><TokenFlow items={['spacing-4', '16 px']} /></div>
-          <div className="spacing-card-flow"><article className="spacing-card"><h3>O papel de cada texto</h3><p>Os nove tokens de <CodeTag>sys-spacing</CodeTag> apontam para valores da coleção <CodeTag>ref</CodeTag>.<br />Eles oferecem uma seleção da escala com nomes como <CodeTag>xs</CodeTag>, <CodeTag>md</CodeTag> e <CodeTag>lg</CodeTag>.</p></article><TokenFlow items={['lg', 'spacing-4', '16 px']} /></div>
+          <div className="spacing-card-flow"><article className="spacing-card"><h3>Uma escala de referência</h3><p>A escala cresce em passos de 4 px, de zero até 80 px. O número do token indica sua posição na escala de valores.</p></article><TokenFlow items={['spacing-4', '16 px']} /></div>
+          <div className="spacing-card-flow"><article className="spacing-card"><h3>O papel de cada texto</h3><p>Os aliases de <CodeTag>sys-spacing</CodeTag> apontam para a coleção <CodeTag>ref</CodeTag> e indicam posições relativas na escala.</p></article><TokenFlow items={['lg', 'spacing-4', '16 px']} /></div>
         </div>
       </div>
       <div className="text-group"><h3>O contexto define a aplicação</h3><p>Os nomes indicam posições relativas na escala. O arquivo não estabelece, por exemplo, que <CodeTag>lg</CodeTag> seja obrigatório em cards ou que <CodeTag>xl</CodeTag> seja a distância entre seções. Essas regras dependem do contexto e ainda precisam ser documentadas.</p></div>
@@ -91,9 +91,9 @@ export function Spacing() {
       <div className="content-group"><p>A escolha da distância ajuda a expressar relação e prioridade. Estas orientações são propostas de documentação para o portal e precisam ser alinhadas às regras dos componentes.</p>
         <div className="spacing-cards spacing-guidelines">
           <article className="spacing-card"><h3>Aproxime conteúdos relacionados</h3><p>Elementos do mesmo grupo podem ter uma distância menor que a utilizada entre grupos distintos. Defina essa relação de forma consistente ao longo da página.</p></article>
-          <article className="spacing-card"><h3>Preserve a composição</h3><p>Use <CodeTag>padding</CodeTag> para o respiro interno e <CodeTag>gap</CodeTag> para a distância entre itens de um layout. <CodeTag>Margin</CodeTag> controla o espaço externo de um elemento e depende do fluxo em que ele está inserido.</p></article>
+          <article className="spacing-card"><h3>Preserve a composição</h3><p>Use <CodeTag>padding</CodeTag> para o respiro interno e <CodeTag>gap</CodeTag> para a distância entre itens. <CodeTag>Margin</CodeTag> controla o espaço externo de um elemento e depende do fluxo em que ele está inserido.</p></article>
           <article className="spacing-card"><h3>Adapte sem inventar uma nova escala</h3><p>Em telas menores, reveja agrupamentos e disposição. Alterações nas medidas devem considerar a escala existente e regras responsivas aprovadas.</p></article>
-          <article className="spacing-card"><h3>Trate auto como um caso específico</h3><p>O primitivo <CodeTag>spacing-auto</CodeTag> tem valor <CodeTag>auto</CodeTag>. Ele não representa uma distância fixa em pixels; sua aplicação depende de a propriedade CSS aceitar esse valor, como em determinados usos de <CodeTag>margin</CodeTag>.</p></article>
+          <article className="spacing-card"><h3>Trate auto como um caso específico</h3><p>O token <CodeTag>spacing-auto</CodeTag> tem valor <CodeTag>auto</CodeTag>. Ele não indica uma medida fixa. Seu efeito depende da propriedade CSS e, em <CodeTag>margin</CodeTag>, pode distribuir o espaço disponível.</p></article>
         </div>
       </div>
     </SpacingSection>

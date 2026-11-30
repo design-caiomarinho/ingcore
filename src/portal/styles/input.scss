@@ -23,7 +23,7 @@
     &:focus, &:focus-visible { outline: none; }
     &::-webkit-search-cancel-button, &::-webkit-search-decoration { -webkit-appearance: none; }
   }
-  &:not([data-disabled]):not([data-invalid]) .input-control:focus-within,
+  &:not(.select-field):not([data-disabled]):not([data-invalid]) .input-control:focus-within,
   &:not([data-disabled]):not([data-invalid]) .input-control:active { border-color: var(--sys-color-border-brand-primary); }
   &[data-invalid] .input-control { border-color: var(--sys-color-border-critical); }
   &[data-disabled] {

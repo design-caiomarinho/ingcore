@@ -6,9 +6,9 @@
   .section-content h3 { @include type.text('heading-sm'); line-height: var(--ref-font-line-tight); }
   .section-content p { color: var(--sys-color-content-secondary); }
   .content-group { display: flex; flex-direction: column; gap: 32px; }
-  .text-group { display: flex; flex-direction: column; gap: 16px; }
+  .text-group { display: flex; flex-direction: column; gap: 8px; }
   .type-cards { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
-  .type-card { border: 1px solid var(--sys-color-border-primary); border-radius: 12px; padding: 24px; display: flex; flex-direction: column; gap: 16px; }
+  .type-card { border: 1px solid var(--sys-color-border-primary); border-radius: 12px; padding: 24px; display: flex; flex-direction: column; gap: 8px; }
   .type-family-card { display: flex; flex-direction: column; align-items: flex-start; gap: 32px; padding: 24px; border: 1px solid var(--sys-color-border-primary); border-radius: 8px; }
   .type-family-specimen { display: flex; flex-direction: column; gap: 64px; height: 180px; min-width: 0; h3 { @include type.text('heading-sm'); color: var(--sys-color-content-secondary); } }
   .type-family-specimen > div { display: flex; flex-direction: column; gap: 8px; }
@@ -40,7 +40,7 @@
   .type-details[data-open] { grid-template-rows: 1fr; opacity: 1; visibility: visible; }
   .type-details-clip { min-height: 0; overflow: hidden; }
   .type-details-content { display: flex; flex-direction: column; gap: 16px; padding-top: 16px; }
-  .type-css { padding: 24px; border: 1px solid var(--sys-color-border-inverse); border-radius: 8px; background: var(--sys-color-surface-inverse); color: var(--sys-color-content-inverse); }
+  .type-css { padding: 24px; border: 1px solid var(--sys-color-border-primary); border-radius: 8px; background: var(--sys-color-surface-strong); color: var(--sys-color-content-secondary); }
   .type-references { display: flex; flex-direction: column; gap: 16px; width: 100%; margin: 0; }
   .type-references > div { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; }
   .type-references > div:not(:last-child) { border-bottom: 1px solid var(--sys-color-border-primary); padding-bottom: 16px; }

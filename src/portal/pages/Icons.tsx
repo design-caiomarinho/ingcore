@@ -1,5 +1,6 @@
 import { useMemo, useState } from 'react';
 import { DocumentationPage } from '../components/DocumentationPage';
+import { PreviewFrame } from '../components/PreviewFrame';
 import { InputField } from '../components/InputField';
 import { Button } from '../components/Button';
 import { TextLink } from '../components/TextLink';
@@ -59,7 +60,7 @@ export function Icons() {
             <TablePagination total={filtered.length} page={page} pageSize={pageSize} onPageChange={setPage} label="Páginas de ícones" summaryLabel="Ícones por página:" />
           </> : <p className="icons-empty" role="status">Nenhum ícone encontrado.</p>}
           <div className="icon-detail">
-            <span className="icon-detail-preview"><span className="icon-image"><img src={assetUrl(`design-system-icons/${selected.id}.svg`)} alt="" /></span></span>
+            <PreviewFrame className="icon-detail-preview"><span className="icon-image"><img src={assetUrl(`design-system-icons/${selected.id}.svg`)} alt="" /></span></PreviewFrame>
             <div className="icon-detail-info"><h3>{selected.name}</h3><p>{reference}</p><p>Frame de origem: 24 × 24 px</p></div>
             <div className="icon-detail-actions"><a className="button button--outlined button--medium" href={`https://www.figma.com/design/rDna8D13lVQpYDLx4Yjbzf/IngCore---Design-System?node-id=${selected.id}`} target="_blank" rel="noreferrer">Abrir Figma</a>
               <Button variant="outlined" iconOnly icon={<img src={assetUrl('icons/copy.svg')} alt="" />} aria-label="Copiar SVG do ícone" onClick={copy} /></div>
@@ -74,9 +75,9 @@ export function Icons() {
       <div className="section-content"><p>A escolha da distância ajuda a expressar relação e prioridade. Estas orientações são propostas de documentação para o portal e precisam ser alinhadas às regras dos componentes.</p>
         <div className="icons-guidelines">
           <article><h3>Uma intenção consistente</h3><p>Use o mesmo símbolo para a mesma ação ao longo da interface. Nomes técnicos iguais devem apontar para a mesma referência do catálogo.</p></article>
-          <article><h3>Ícone informativo ou decorativo</h3><p>Se o ícone transmite informação sem um texto equivalente, forneça uma alternativa acessível. Quando apenas repete o texto ao lado, trate-o como apoio decorativo.</p></article>
-          <article><h3>Nomeie a ação, não o desenho</h3><p>Uma ação de busca pode ser chamada de “Pesquisar”. O nome interno search-normal ajuda a localizar o arquivo, mas não precisa ser o texto apresentado ao usuário.</p></article>
-          <article><h3>Considere o alvo de interação</h3><p>O tamanho visível do ícone e a área clicável do controle são medidas distintas. A definição dessa área pertence ao componente que recebe o ícone.</p></article>
+          <article><h3>Ícone informativo ou decorativo</h3><p>Forneça uma alternativa acessível ao ícone que transmite informação. Se ele apenas repete o texto, trate-o como decorativo.</p></article>
+          <article><h3>Nomeie a ação, não o desenho</h3><p>Nomeie a ação como “Pesquisar”. O nome técnico search-normal identifica o arquivo e não precisa ser apresentado ao usuário.</p></article>
+          <article><h3>Considere o alvo de interação</h3><p>Diferencie o tamanho do ícone da área clicável do controle. Essa área deve seguir a definição do componente que recebe o ícone.</p></article>
         </div>
       </div>
     </section>

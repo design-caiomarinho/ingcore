@@ -63,11 +63,12 @@ export function Colors() {
           <div className="theme-examples">{[
             { title: '97:695', body: '97:696', code: '97:697', dark: false },
             { title: '97:701', body: '97:702', code: '97:703', dark: true },
-          ].map(theme => <article className={`theme-card${theme.dark ? ' theme-card--dark' : ''}`} key={theme.title}>
-            <div className="text-group"><h3>{text(theme.title as keyof typeof content.texts)}</h3><p><InlineCode>{text(theme.body as keyof typeof content.texts)}</InlineCode></p></div>
-            <div className="text-group"><pre className="code-block"><code>{text(theme.code as keyof typeof content.texts)}</code></pre>
-            </div>
-          </article>)}</div>
+          ].map(theme => <div className="token-column" key={theme.title}>
+            <article className={`theme-card${theme.dark ? ' theme-card--dark' : ''}`}>
+              <div className="text-group"><h3>{text(theme.title as keyof typeof content.texts)}</h3><p><InlineCode>{text(theme.body as keyof typeof content.texts)}</InlineCode></p></div>
+            </article>
+            <pre className="code-block"><code>{text(theme.code as keyof typeof content.texts)}</code></pre>
+          </div>)}</div>
           <p><InlineCode>{text('97:706')}</InlineCode></p>
           <CodeExample id="97:708" />
         </div>

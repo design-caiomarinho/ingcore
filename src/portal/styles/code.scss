@@ -1,8 +1,8 @@
 @use './typography' as type;
 
-// A família aprovada é Roboto Mono, com fallback monoespaçado.
+// JetBrains Mono é carregada localmente, com fallback monoespaçado.
 .portal-theme {
-  .code-text, .code-block { @include type.text('code-md-medium'); }
+  code, .code-text, .code-block { @include type.text('code-md-medium'); }
   .code-block {
     margin: 0; width: 100%; min-width: 0; max-width: 100%; padding: 24px;
     white-space: pre; overflow-x: auto;

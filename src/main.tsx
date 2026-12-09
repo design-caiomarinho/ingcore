@@ -81,7 +81,8 @@ function App() {
 }
 
 // Aguarda as faces locais antes de exibir os textos, evitando a troca do fallback.
-await Promise.allSettled([400, 500, 600, 700].map(weight =>
-  document.fonts.load(weight + ' 14px "Inter"', 'Construção IngCore'),
-));
+await Promise.allSettled([
+  ...[400, 500, 600, 700].map(weight => document.fonts.load(weight + ' 14px "Inter"', 'Construção IngCore')),
+  document.fonts.load('500 12px "JetBrains Mono"', 'Código IngCore'),
+]);
 createRoot(document.getElementById('root')!).render(<StrictMode><App /></StrictMode>);

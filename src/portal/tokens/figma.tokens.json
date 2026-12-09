@@ -2419,7 +2419,7 @@
           "name": "font/family/mono",
           "type": "STRING",
           "values": {
-            "13:0": "Roboto Mono"
+            "13:0": "JetBrains Mono"
           },
           "scopes": [
             "FONT_FAMILY"

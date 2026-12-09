@@ -473,8 +473,8 @@
       "properties": {
         "fontFamily": {
           "cssVar": "--sys-type-code-md-medium-family",
-          "value": "\"Roboto Mono\"",
-          "sourceValue": "Roboto Mono"
+          "value": "\"JetBrains Mono\"",
+          "sourceValue": "JetBrains Mono"
         },
         "fontSize": {
           "cssVar": "--sys-type-code-md-medium-size",
@@ -3866,9 +3866,9 @@
       "group": "font/family",
       "cssVar": "--ref-font-family-mono",
       "originalCodeSyntax": null,
-      "value": "\"Roboto Mono\"",
-      "resolvedValue": "\"Roboto Mono\"",
-      "sourceValue": "Roboto Mono",
+      "value": "\"JetBrains Mono\"",
+      "resolvedValue": "\"JetBrains Mono\"",
+      "sourceValue": "JetBrains Mono",
       "hexPreview": null,
       "alpha": null,
       "alias": null
@@ -7841,8 +7841,8 @@
       "cssVar": "--sys-type-code-md-medium-family",
       "originalCodeSyntax": null,
       "value": "var(--ref-font-family-mono)",
-      "resolvedValue": "\"Roboto Mono\"",
-      "sourceValue": "Roboto Mono",
+      "resolvedValue": "\"JetBrains Mono\"",
+      "sourceValue": "JetBrains Mono",
       "hexPreview": null,
       "alpha": null,
       "alias": {

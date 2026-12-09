@@ -15,7 +15,7 @@
     thead th:last-child { border-top-right-radius: 8px; }
     tbody tr:last-child > :first-child { border-bottom-left-radius: 8px; }
     tbody tr:last-child > :last-child { border-bottom-right-radius: 8px; }
-    code:not(.code-tag) { font: inherit; letter-spacing: inherit; white-space: nowrap; }
+    code:not(.code-tag) { @include type.text('code-md-medium'); white-space: nowrap; }
   }
   .table-pagination { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 16px; }
   .table-pagination-summary { display: flex; flex-direction: column; gap: 4px; p { margin: 0; } p:last-child { @include type.text('body-sm-regular'); color: var(--sys-color-content-tertiary); } }

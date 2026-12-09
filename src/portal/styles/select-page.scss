@@ -1,0 +1,7 @@
+.selects-page {
+  .input-sample > .preview-canvas { align-items: flex-start; }
+  .input-preview .input-example { max-width: 250px; }
+  .section-content .ds-select .input-hint p { color: var(--select-muted); }
+  .section-content .ds-select [data-invalid] .input-hint p { color: var(--select-critical-content); }
+  .section-content .ds-select [data-disabled] .input-hint p { color: var(--select-disabled-content); }
+}

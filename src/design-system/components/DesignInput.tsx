@@ -21,12 +21,12 @@ const color = (path: string) => {
 const space = (name: string) => `${spacingSemantic.find(token => token.name === name)!.value}px`;
 const radius = (name: string) => `${radiusSemantic.find(token => token.name === name)!.value}px`;
 const body = typographyRecipes.find(token => token.id === 'body/md/regular')!;
-const valueType = typographyRecipes.find(token => token.id === 'body/md/medium')!;
+const valueType = typographyRecipes.find(token => token.id === 'body/lg/medium')!;
 const hintType = typographyRecipes.find(token => token.id === 'body/sm/regular')!;
 const recipe = {
   '--ds-input-family': body.family, '--ds-input-size': `${body.size}px`, '--ds-input-weight': body.weight,
   '--ds-input-line': Number.parseFloat(body.height) / 100, '--ds-input-tracking': `${Number.parseFloat(body.letterSpacing) / 100}em`,
-  '--ds-input-value-weight': valueType.weight,
+  '--ds-input-value-weight': valueType.weight, '--ds-input-value-size': valueType.size + 'px',
   '--ds-input-hint-size': `${hintType.size}px`, '--ds-input-hint-weight': hintType.weight,
   '--ds-input-hint-line': Number.parseFloat(hintType.height) / 100,
   '--ds-input-content': color('content/primary'), '--ds-input-placeholder': color('content/tertiary'),

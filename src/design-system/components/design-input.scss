@@ -6,7 +6,7 @@
   .ds-input-control { display: flex; align-items: center; gap: var(--ds-input-slot-gap); position: relative; box-sizing: border-box; height: 40px; padding: 0 var(--ds-input-padding); border: var(--ds-input-stroke) solid var(--ds-input-border); border-radius: var(--ds-input-radius); background: var(--ds-input-surface); transition: border-color 300ms ease-in-out, background-color 300ms ease-in-out, opacity 300ms ease-in-out; }
   .ds-input-control::after { content: ''; position: absolute; inset: -5px; pointer-events: none; border: var(--ds-input-stroke) solid var(--ds-input-brand); border-radius: var(--ds-input-focus-radius); opacity: 0; transition: opacity 300ms ease-in-out; }
   .ds-input-content { display: flex; flex: 1; align-items: center; gap: var(--ds-input-icon-gap); min-width: 0; height: 100%; }
-  input { width: 100%; min-width: 0; height: 100%; margin: 0; padding: 0; border: 0; outline: none; box-shadow: none; border-radius: 0; font: inherit; font-weight: var(--ds-input-value-weight); letter-spacing: inherit; color: var(--ds-input-content); background: transparent; }
+  input { width: 100%; min-width: 0; height: 100%; margin: 0; padding: 0; border: 0; outline: none; box-shadow: none; border-radius: 0; font: inherit; font-weight: var(--ds-input-value-weight); font-size: var(--ds-input-value-size); letter-spacing: inherit; color: var(--ds-input-content); background: transparent; }
   input::placeholder { font-weight: var(--ds-input-value-weight); color: var(--ds-input-placeholder); opacity: 1; }
   input:focus, input:focus-visible { outline: none; }
   .ds-input-icon { position: relative; display: flex; flex: none; align-items: center; justify-content: center; width: 16px; height: 16px; pointer-events: none; }

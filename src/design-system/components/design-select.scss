@@ -7,7 +7,7 @@
     color: var(--select-content);
   }
 
-  .select-value, .select-search { font-weight: var(--select-medium); }
+  .select-value, .select-search { font-weight: var(--select-medium); font-size: var(--select-value-size); }
   .select-value[data-placeholder], .select-search::placeholder { color: var(--select-muted); font-weight: var(--select-medium); }
   .select-trigger { border-color: var(--select-border); background: var(--select-surface); }
   .select-trigger::after { border-color: var(--select-brand); }
@@ -47,7 +47,7 @@
     border: 1px solid var(--select-brand);
     border-radius: 999px;
     color: var(--select-brand);
-    font-size: 12px;
+    font-size: var(--select-value-size);
     font-weight: var(--select-medium);
   }
   .ds-select-tag > span:first-child { flex: none; display: grid; place-items: center; }

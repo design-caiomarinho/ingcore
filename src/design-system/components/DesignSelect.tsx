@@ -17,12 +17,12 @@ type Props = {
   invalid?: boolean; disabled?: boolean;
 };
 const body = typographyRecipes.find(recipe => recipe.id === 'body/md/regular')!;
-const medium = typographyRecipes.find(recipe => recipe.id === 'body/md/medium')!;
+const medium = typographyRecipes.find(recipe => recipe.id === 'body/lg/medium')!;
 const small = typographyRecipes.find(recipe => recipe.id === 'body/sm/regular')!;
 const color = (path: string) => colorRows.find(row => row.layer === 'semantic' && row.path === path)!.light.hex;
 const recipe = {
   '--select-font': body.family, '--select-size': body.size + 'px', '--select-line': parseFloat(body.height) / 100,
-  '--select-weight': body.weight, '--select-medium': medium.weight, '--select-small': small.size + 'px',
+  '--select-weight': body.weight, '--select-medium': medium.weight, '--select-value-size': medium.size + 'px', '--select-small': small.size + 'px',
   '--select-surface': color('surface/default'), '--select-border': color('border/default'), '--select-brand': color('border/brand'),
   '--select-critical': color('border/critical'), '--select-critical-content': color('content/critical'),
   '--select-content': color('content/primary'), '--select-secondary': color('content/secondary'), '--select-muted': color('content/tertiary'),

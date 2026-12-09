@@ -35,6 +35,7 @@ function CheckboxExplorer() {
     `label={${JSON.stringify(label || 'Opção')}}`,
     !showLabel && 'showLabel={false}',
     variant === 'Radio' && 'variant="Radio"',
+    variant === 'Radio' && 'onClick={() => { if (checked) setChecked(false); }}',
     state === 'Disabled' && 'disabled',
     'checked={checked}',
     'onChange={(event) => setChecked(event.target.checked)}',
@@ -50,7 +51,8 @@ function CheckboxExplorer() {
     </div>
     <PreviewFrame className="input-preview"><div className="checkbox-example">
       <DesignCheckbox label={label || 'Opção'} showLabel={showLabel} variant={variant} previewState={state}
-        checked={checked} onChange={event => setChecked(event.target.checked)} />
+        checked={checked} onChange={event => setChecked(event.target.checked)}
+        onClick={() => { if (variant === 'Radio' && checked) setChecked(false); }} />
     </div></PreviewFrame>
     <ComponentCode component="Checkbox" command="npx ingcore@latest add checkbox" example={example} />
   </div>;
@@ -61,7 +63,8 @@ function Sample({variant = 'Checkbox', selected = false, state = 'Default', show
   const [checked, setChecked] = useState(selected);
   return <PreviewFrame className="input-sample">
     <DesignCheckbox label="Receber notificações" variant={variant} showLabel={showLabel} previewState={state}
-      checked={checked} onChange={event => setChecked(event.target.checked)} />
+      checked={checked} onChange={event => setChecked(event.target.checked)}
+        onClick={() => { if (variant === 'Radio' && checked) setChecked(false); }} />
   </PreviewFrame>;
 }
 export function Checkboxes() {

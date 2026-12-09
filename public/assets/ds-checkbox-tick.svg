@@ -1,4 +1,4 @@
-<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="12" height="12" viewBox="0 0 12 12" fill="none" xmlns="http://www.w3.org/2000/svg">
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="12" height="12" viewBox="0.25 0.25 12 12" fill="none" xmlns="http://www.w3.org/2000/svg">
 <g id="tick-circle">
 <path id="Vector (Stroke)" d="M9.22998 3.73975C9.37369 3.59065 9.61113 3.58629 9.76025 3.72998C9.90935 3.87369 9.91371 4.11113 9.77002 4.26025L5.43408 8.76025C5.36339 8.83358 5.26592 8.87501 5.16406 8.875C5.06213 8.87495 4.9647 8.83323 4.89404 8.75977L2.72949 6.50977C2.58613 6.36049 2.59104 6.12299 2.74023 5.97949C2.88952 5.83613 3.12701 5.84104 3.27051 5.99023L5.16406 7.95898L9.22998 3.73975Z" fill="white"/>
 <path id="Vector" opacity="0" d="M1.125 1.125H10.875V10.875H1.125V1.125Z" stroke-width="2.25" stroke="white"/>

@@ -6,7 +6,7 @@ import { NavButton, NavLink } from './NavButton';
 const groups = [
   { title: 'Introdução', items: [{ label: 'Primeiros passos', current: true }] },
   { title: 'Fundamentos', items: [{ label: 'Cores' }, { label: 'Tipografia' }, { label: 'Espaçamentos' }, { label: 'Ícones' }, { label: 'Arredondamento' }, { label: 'Bordas' }, { label: 'Elevação e sombras' }, { label: 'Transparência' }] },
-  { title: 'COMPONENTS', items: [{ label: 'Button' }, { label: 'Input' }, { label: 'Select' }, { label: 'Checkbox' }] },
+  { title: 'COMPONENTS', items: [{ label: 'Button' }, { label: 'Checkbox' }, { label: 'Input' }, { label: 'Select' }] },
   { title: 'Padrões', items: [{ label: 'Formulários' }] },
   { title: 'Recursos', items: [{ label: 'Biblioteca Figma' }] },
 ];

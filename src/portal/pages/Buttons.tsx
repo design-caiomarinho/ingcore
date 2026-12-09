@@ -4,7 +4,7 @@ import { PreviewFrame } from '../components/PreviewFrame';
 import { SelectField } from '../components/SelectField';
 import { radiusSemantic } from '../../design-system/tokens/radius';
 import { InputField } from '../components/InputField';
-import { ButtonCode } from '../components/ButtonCode';
+import { ComponentCode } from '../components/ComponentCode';
 import { buttonUsageCode } from '../../design-system/components/button-code';
 import { DesignButton, type DesignButtonState, type DesignButtonVariant } from '../../design-system/components/DesignButton';
 import '../styles/buttons-page.scss';
@@ -45,7 +45,7 @@ function ButtonExplorer() {
       <SelectField label="Ícone" value={icon} options={variant === 'Link' ? ['Sem ícone', 'Ícone à esquerda', 'Ícone à direita'] : ['Sem ícone', 'Ícone à esquerda', 'Ícone à direita', 'Somente ícone']} onChange={setIcon} />
     </div>
     <div className="button-preview"><div className="button-canvas"><DesignButton animateSize variant={variant} size={size} previewState={state === 'Default' ? undefined : state} icon={icon === 'Ícone à esquerda' || icon === 'Ícone à direita'} iconPosition={icon === 'Ícone à direita' ? 'right' : 'left'} onlyIcon={icon === 'Somente ícone'} aria-label={icon === 'Somente ícone' ? text.trim() || 'Adicionar item' : undefined}>{text || 'Button'}</DesignButton></div></div>
-    <ButtonCode example={buttonUsageCode({text, variant, size, disabled: state === 'Disabled', icon})} />
+    <ComponentCode example={buttonUsageCode({text, variant, size, disabled: state === 'Disabled', icon})} />
   </div>;
 }
 export function Buttons() {

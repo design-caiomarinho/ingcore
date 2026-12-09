@@ -1,0 +1,22 @@
+@use './typography' as type;
+:is(.buttons-page, .inputs-page) {
+  .component-code { position: relative; display: flex; flex-direction: column; gap: 24px; min-width: 0; }
+  .component-code-usage, .component-install { display: flex; flex-direction: column; gap: 16px; min-width: 0; }
+  .component-code-panel { position: relative; min-width: 0; border: 1px solid var(--sys-color-border-primary); border-radius: 8px; overflow: hidden; background: var(--sys-color-surface-strong); color: var(--sys-color-content-secondary); }
+  .component-code-panel > .code-copy { position: absolute; top: 8px; right: 8px; z-index: 1; }
+  .component-code-panel .code-block { max-height: 300px; border: 0; border-radius: 0; padding: 24px 56px 24px 24px; background: transparent; }
+  .component-code-panel .code-block:focus-visible { outline: 1px solid var(--sys-color-border-brand-primary); outline-offset: -4px; }
+  .component-code-status { @include type.text('body-sm-regular'); }
+  .component-code-status:empty { display: none; }
+  .component-code-status[data-success] { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+  .component-install-command { position: relative; display: flex; align-items: center; min-height: 48px; min-width: 0; padding: 16px 56px 16px 16px; border: 1px solid var(--sys-color-border-primary); border-radius: 8px; background: var(--sys-color-surface-strong); }
+  .component-install-command > .code-copy { position: absolute; top: 8px; right: 8px; }
+  .component-install-command .code-block { flex: 1; width: auto; min-width: 0; padding: 0; border: 0; border-radius: 0; background: transparent; }
+}
+@media (max-width: 1199px) {
+  :is(.buttons-page, .inputs-page) .component-code-panel .code-block { white-space: pre-wrap; overflow-wrap: anywhere; padding: 16px 56px 16px 16px; }
+  :is(.buttons-page, .inputs-page) .component-install-command .code-block { white-space: pre-wrap; overflow-wrap: anywhere; }
+}
+
+
+.component-code-text { display: flex; flex-direction: column; gap: 8px; }

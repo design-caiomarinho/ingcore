@@ -49,27 +49,9 @@
 @media (max-width: 767px) {
   .buttons-page {
     .button-two-columns, .button-variants, .button-states, .button-anatomy { grid-template-columns: minmax(0, 1fr); }
-    .button-settings { grid-template-columns: minmax(0, 1fr); }
+    .button-settings { grid-template-columns: repeat(2, minmax(0, 1fr)); }
     .button-canvas { padding: 16px; }
   }
 }
 
-.buttons-page {
-  .button-code { position: relative; display: flex; flex-direction: column; gap: 24px; min-width: 0; }
-  .button-code-usage, .button-install { display: flex; flex-direction: column; gap: 16px; min-width: 0; }
-  .button-code-panel { position: relative; min-width: 0; border: 1px solid var(--sys-color-border-primary); border-radius: 8px; overflow: hidden; background: var(--sys-color-surface-strong); color: var(--sys-color-content-secondary); }
-  .button-code-panel > .code-copy { position: absolute; top: 8px; right: 8px; z-index: 1; }
-  .button-code-panel .code-block { max-height: 360px; border: 0; border-radius: 0; padding: 24px 56px 24px 24px; background: transparent; }
-  .button-code-panel .code-block:focus-visible { outline: 1px solid var(--sys-color-border-brand-primary); outline-offset: -4px; }
-  .button-code-status { @include type.text('body-sm-regular'); }
-  .button-code-status:empty { display: none; }
-  .button-code-status[data-success] { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
-  .button-install-command { position: relative; display: flex; align-items: center; min-height: 48px; min-width: 0; padding: 16px 56px 16px 16px; border: 1px solid var(--sys-color-border-primary); border-radius: 8px; background: var(--sys-color-surface-strong); }
-  .button-install-command > .code-copy { position: absolute; top: 8px; right: 8px; }
-  .button-install-command .code-block { flex: 1; width: auto; min-width: 0; padding: 0; border: 0; border-radius: 0; background: transparent; }
-}
-@media (max-width: 767px) {
-  .buttons-page .button-code-panel .code-block { white-space: pre-wrap; overflow-wrap: anywhere; padding: 16px 56px 16px 16px; }
-  .buttons-page .button-install-command .code-block { white-space: pre-wrap; overflow-wrap: anywhere; }
-}
 @media (max-width: 389px) { .buttons-page .preview-frame > .preview-canvas { padding: 8px; } }

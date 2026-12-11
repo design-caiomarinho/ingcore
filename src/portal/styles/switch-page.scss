@@ -1,0 +1,5 @@
+.switch-example { width: 100%; min-width: 0; display: flex; justify-content: center; }
+.switch-samples { display: flex; align-items: center; justify-content: center; gap: 24px; width: 100%; min-width: 0; }
+.switch-variations { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+@media (max-width: 767px) { .switch-variations { grid-template-columns: minmax(0, 1fr); } }
+

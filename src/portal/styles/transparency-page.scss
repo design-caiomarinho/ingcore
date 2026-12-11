@@ -17,7 +17,7 @@
   .transparency-options { display: flex; flex-wrap: wrap; gap: 8px; }
   .transparency-options .button { min-width: 80px; }
   .transparency-preview { padding: 8px; border: 1px solid var(--sys-color-border-primary); border-radius: 8px; }
-  .transparency-canvas { height: 350px; padding: 40px; display: flex; align-items: center; justify-content: center; background: var(--sys-color-surface-strong); border-radius: 8px; }
+  .transparency-canvas { height: 350px; padding: 40px; display: flex; align-items: center; justify-content: center; background: transparent; border-radius: 8px; }
   .transparency-composition { position: relative; width: 280px; max-width: 100%; height: 160px; }
   .transparency-backdrop { position: absolute; left: -24px; top: -24px; width: 55%; height: 100%; background: var(--sys-color-surface-empashis); border-radius: 8px; }
   .transparency-surface { position: relative; display: flex; align-items: center; justify-content: center; width: 100%; height: 100%; border-radius: 8px; transition: opacity 300ms ease-in-out; }
@@ -26,7 +26,7 @@
   .transparency-surface > span { @include type.text('body-lg-regular'); color: var(--sys-color-content-primary); }
   .transparency-note { margin-top: 24px; }
   .transparency-examples { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
-  .transparency-example-canvas { display: flex; align-items: center; justify-content: center; width: 100%; height: 144px; margin-bottom: 8px; border-radius: 8px; background: var(--sys-color-surface-strong); }
+  .transparency-example-canvas { display: flex; align-items: center; justify-content: center; width: 100%; height: 144px; margin-bottom: 8px; border-radius: 8px; background: transparent; }
   .transparency-example { width: 120px; max-width: calc(100% - 48px); height: 64px; border-radius: 8px; background: var(--sys-color-surface-default); }
   #aplicacao > .section-content { padding-bottom: 48px; }
   .section-buttons { gap: 4px; }

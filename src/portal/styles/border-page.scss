@@ -17,7 +17,7 @@
   .border-options { display: flex; flex-wrap: wrap; gap: 8px; }
   .border-options .button { width: 80px; }
   .border-preview { padding: 8px; border: 1px solid var(--sys-color-border-primary); border-radius: 8px; }
-  .border-canvas { position: relative; height: 350px; overflow: hidden; background: var(--sys-color-surface-strong); border-radius: 8px; }
+  .border-canvas { position: relative; height: 350px; overflow: hidden; background: transparent; border-radius: 8px; }
   .border-surface { position: absolute; left: 106px; right: -1px; bottom: -1px; height: 244px; background: var(--sys-color-surface-brand-subtle-default); border-radius: 8px 0 0; }
   .border-surface::before { content: ''; position: absolute; inset: 0; pointer-events: none; border-style: solid; border-color: var(--sys-color-border-brand-primary); border-width: var(--stroke-width) 0 0 var(--stroke-width); border-radius: inherit; opacity: var(--stroke-opacity); transition: opacity 300ms ease-in-out, border-width 300ms ease-in-out; }
   .border-surface > span { @include type.text('body-lg-regular'); position: absolute; left: 12px; top: 12px; color: var(--sys-color-content-brand); }

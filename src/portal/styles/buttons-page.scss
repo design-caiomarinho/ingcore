@@ -20,7 +20,7 @@
     .input-label, .input { @include type.text('body-sm-regular'); }
   }
   .button-preview { padding: 8px; border: 1px solid var(--sys-color-border-primary); border-radius: 8px; }
-  .button-canvas { display: flex; justify-content: center; align-items: center; height: 350px; padding: 40px; background: var(--sys-color-surface-strong); border-radius: 8px; }
+  .button-canvas { display: flex; justify-content: center; align-items: center; height: 350px; padding: 40px; background: transparent; border-radius: 8px; }
   .button-variants { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; }
   .preview-frame > .preview-canvas { min-height: 96px; padding: 16px; }
   .button-inline-samples { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }

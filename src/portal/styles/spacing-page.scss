@@ -27,7 +27,7 @@
   .spacing-application { display: flex; flex-direction: column; gap: 32px; }
   .spacing-options { display: flex; flex-wrap: wrap; gap: 8px; .button { width: 64px; } }
   .spacing-preview { border: 1px solid var(--sys-color-border-primary); border-radius: 8px; padding: 8px; }
-  .spacing-preview-canvas { height: 350px; padding: 0; display: flex; align-items: center; justify-content: center; background: var(--sys-color-surface-strong); border-radius: 8px; }
+  .spacing-preview-canvas { height: 350px; padding: 0; display: flex; align-items: center; justify-content: center; background: transparent; border-radius: 8px; }
   .spacing-preview-content { position: relative; isolation: isolate; overflow: hidden; display: flex; flex-direction: column; width: max-content; min-width: min(321px, 100%); max-width: 100%; border: 0; border-radius: 8px; background: var(--sys-color-surface-brand-subtle-strong); transition: padding 300ms ease-in-out, gap 300ms ease-in-out; }
   .spacing-preview-content > div { @include type.text('body-lg-regular'); padding: 16px 24px; text-align: center; background: var(--sys-color-surface-default); border-radius: 4px; color: var(--sys-color-content-secondary); }
   .spacing-guidelines { gap: 16px; }

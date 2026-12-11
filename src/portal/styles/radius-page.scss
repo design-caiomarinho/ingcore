@@ -17,7 +17,7 @@
   .radius-options .button { min-width: 64px; }
   .radius-selection { @include type.text('body-sm-regular'); }
   .radius-preview { padding: 8px; border: 1px solid var(--sys-color-border-primary); border-radius: 8px; }
-  .radius-canvas { height: 350px; display: flex; justify-content: center; align-items: center; overflow: hidden; background: var(--sys-color-surface-strong); border-radius: 8px; }
+  .radius-canvas { height: 350px; display: flex; justify-content: center; align-items: center; overflow: hidden; background: transparent; border-radius: 8px; }
   .radius-surface { position: relative; width: 476px; height: 244px; display: flex; justify-content: center; align-items: center; padding: 12px; border-radius: min(var(--corner-radius), 122px); background: var(--sys-color-surface-brand-subtle-default); border: 1px dashed var(--sys-color-border-brand-primary); transition: border-radius 300ms ease-in-out; }
   .radius-surface > span { @include type.text('body-lg-regular'); align-self: flex-start; position: absolute; left: 16px; top: 16px; color: var(--sys-color-content-brand); transition: left 300ms ease-in-out; }
   .radius-shape { @include type.text('body-lg-regular'); position: relative; display: flex; justify-content: center; align-items: center; width: 150px; height: 150px; border-radius: min(var(--corner-radius), 75px); border: 1px dashed var(--sys-color-border-brand-primary); background: var(--sys-color-surface-default); color: var(--sys-color-content-secondary); transition: border-radius 300ms ease-in-out; }

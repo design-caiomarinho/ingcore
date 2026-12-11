@@ -59,9 +59,9 @@ function InputExplorer() {
   return <div className="input-explorer">
     <InputField label="Placeholder" value={placeholder} maxLength={80} onChange={event => setPlaceholder(event.target.value)} />
     <div className="input-settings">
-      <SelectField label="Exibir label" value={showLabel ? 'Sim' : 'Não'} options={['Sim', 'Não']} onChange={item => setShowLabel(item === 'Sim')} />
+      <SelectField label="Exibir label" value={showLabel ? 'True' : 'False'} options={['True', 'False']} onChange={item => setShowLabel(item === 'True')} />
       <InputField label="Label do campo" value={label} disabled={!showLabel} maxLength={60} onChange={event => setLabel(event.target.value)} />
-      <SelectField label="Exibir texto de apoio" value={showHint ? 'Sim' : 'Não'} options={['Sim', 'Não']} onChange={item => setShowHint(item === 'Sim')} />
+      <SelectField label="Exibir texto de apoio" value={showHint ? 'True' : 'False'} options={['True', 'False']} onChange={item => setShowHint(item === 'True')} />
       <InputField label="Texto de apoio" value={hint} disabled={!showHint} maxLength={120} onChange={event => setHint(event.target.value)} />
       <SelectField label="Tipo" value={type} options={['Texto', 'E-mail', 'Senha']} onChange={setType} />
       <SelectField label="Estado" value={state} options={states.map(item => item.name)} onChange={item => setState(item as InputState)} />

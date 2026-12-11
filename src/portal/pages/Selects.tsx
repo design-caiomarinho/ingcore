@@ -42,7 +42,7 @@ function Section({index, children}: {index: number; children: ReactNode}) {
 }
 
 function Toggle({label, enabled, onChange}: {label: string; enabled: boolean; onChange: (enabled: boolean) => void}) {
-  return <SelectField label={label} value={enabled ? 'Sim' : 'Não'} options={['Sim', 'Não']} onChange={value => onChange(value === 'Sim')} />;
+  return <SelectField label={label} value={enabled ? 'True' : 'False'} options={['True', 'False']} onChange={value => onChange(value === 'True')} />;
 }
 
 function SelectExplorer() {

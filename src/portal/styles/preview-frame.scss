@@ -5,7 +5,7 @@
   > .preview-canvas {
     display: flex; align-items: center; justify-content: center;
     width: 100%; min-width: 0; min-height: 144px; padding: 24px;
-    border-radius: 8px; background: var(--sys-color-surface-strong);
+    border-radius: 8px; background: transparent;
   }
 }
 @media (max-width: 389px) { .portal-theme .preview-frame > .preview-canvas { padding: 8px; } }

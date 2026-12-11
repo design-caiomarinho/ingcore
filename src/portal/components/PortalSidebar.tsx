@@ -6,11 +6,11 @@ import { NavButton, NavLink } from './NavButton';
 const groups = [
   { title: 'Introdução', items: [{ label: 'Primeiros passos', current: true }] },
   { title: 'Fundamentos', items: [{ label: 'Cores' }, { label: 'Tipografia' }, { label: 'Espaçamentos' }, { label: 'Ícones' }, { label: 'Arredondamento' }, { label: 'Bordas' }, { label: 'Elevação e sombras' }, { label: 'Transparência' }] },
-  { title: 'COMPONENTS', items: [{ label: 'Button' }, { label: 'Checkbox' }, { label: 'Input' }, { label: 'Select' }] },
+  { title: 'COMPONENTS', items: [{ label: 'Button' }, { label: 'Checkbox' }, { label: 'Input' }, { label: 'Select' }, { label: 'Switch' }] },
   { title: 'Padrões', items: [{ label: 'Formulários' }] },
   { title: 'Recursos', items: [{ label: 'Biblioteca Figma' }] },
 ];
-const routes: Record<string, string> = { 'Primeiros passos': '/home', Cores: '/cores', Tipografia: '/tipografia', Espaçamentos: '/espacamento', Ícones: '/icones', Arredondamento: '/arredondamento', Bordas: '/bordas', 'Elevação e sombras': '/elevacao', Transparência: '/transparencia', Button: '/button', Input: '/input', Select: '/select', Checkbox: '/checkbox' };
+const routes: Record<string, string> = { 'Primeiros passos': '/home', Cores: '/cores', Tipografia: '/tipografia', Espaçamentos: '/espacamento', Ícones: '/icones', Arredondamento: '/arredondamento', Bordas: '/bordas', 'Elevação e sombras': '/elevacao', Transparência: '/transparencia', Button: '/button', Input: '/input', Select: '/select', Checkbox: '/checkbox', Switch: '/switch' };
 
 export function PortalNavigation({ currentItem = 'Primeiros passos' }: { currentItem?: string }) {
   return <nav aria-label="Navegação principal">{groups.map(group => <div className="nav-group" key={group.title}>

@@ -43,10 +43,10 @@ function CheckboxExplorer() {
   const example = `import { useState } from 'react';\nimport { Checkbox } from '@/components/ingcore/Checkbox';\n\nexport function Example() {\n  const [checked, setChecked] = useState(${checked});\n\n  return (\n    <Checkbox\n      ${props}\n    />\n  );\n}`;
   return <div className="input-explorer">
     <div className="input-settings">
-      <SelectField label="Exibir texto" value={showLabel ? 'Sim' : 'Não'} options={['Sim', 'Não']} onChange={value => setShowLabel(value === 'Sim')} />
+      <SelectField label="Exibir texto" value={showLabel ? 'True' : 'False'} options={['True', 'False']} onChange={value => setShowLabel(value === 'True')} />
       <InputField label="Texto da opção" value={label} disabled={!showLabel} maxLength={120} onChange={event => setLabel(event.target.value)} />
       <SelectField label="Tipo" value={variant} options={['Checkbox', 'Radio']} onChange={value => setVariant(value as CheckboxType)} />
-      <SelectField label="Selecionado" value={checked ? 'Sim' : 'Não'} options={['Sim', 'Não']} onChange={value => setChecked(value === 'Sim')} />
+      <SelectField label="Selecionado" value={checked ? 'True' : 'False'} options={['True', 'False']} onChange={value => setChecked(value === 'True')} />
       <SelectField label="Estado" value={state} options={checkboxStates} onChange={value => setState(value as CheckboxState)} />
     </div>
     <PreviewFrame className="input-preview"><div className="checkbox-example">

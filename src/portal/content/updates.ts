@@ -10,6 +10,14 @@ type Update = {
 /** Histórico editorial das páginas e conteúdos do Design System. Componentes e ajustes internos do portal não entram neste histórico. */
 export const updates: Update[] = [
   {
+    id: 'switch-componente',
+    date: '2026-12-11',
+    title: 'Switch',
+    status: 'Novo',
+    description: 'Tamanhos, estados e prévia interativa do Switch, com exemplos de uso para copiar.',
+    href: '/switch',
+  },
+  {
     id: 'checkbox-componente',
     date: '2026-12-09',
     title: 'Checkbox',

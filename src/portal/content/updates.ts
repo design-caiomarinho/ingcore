@@ -10,6 +10,14 @@ type Update = {
 /** Histórico editorial das páginas e conteúdos do Design System. Componentes e ajustes internos do portal não entram neste histórico. */
 export const updates: Update[] = [
   {
+    id: 'tabs-componente',
+    date: '2026-12-11',
+    title: 'Tabs',
+    status: 'Novo',
+    description: 'Variantes, estados e prévia interativa de Tabs, com navegação por teclado e exemplos de código.',
+    href: '/tabs',
+  },
+  {
     id: 'switch-componente',
     date: '2026-12-11',
     title: 'Switch',

@@ -9,7 +9,7 @@ import './design-tabs.scss';
 export const tabsStates = ['Default', 'Hover', 'Pressed', 'Focus', 'Disabled'] as const;
 export type TabsState = typeof tabsStates[number];
 export type TabsVariant = 'Container' | 'Plain';
-export type TabsComposition = 'Texto' | 'Ícone e texto' | 'Somente ícone';
+export type TabsComposition = 'Texto' | 'Ícone e texto';
 export type DesignTabItem = { value: string; label: string; disabled?: boolean; content?: ReactNode };
 const label = typographyRecipes.find(token => token.id === 'label/sm')!;
 const color = (path: string) => colorRows.find(row => row.layer === 'semantic' && row.path === path)!.light.cssValue;
@@ -35,13 +35,12 @@ export const DesignTab = forwardRef<HTMLButtonElement, TabProps>(function Design
 }, ref) {
   const isDisabled = disabled || previewState === 'Disabled';
   return <button {...props} ref={ref} type="button" role="tab" aria-selected={selected} disabled={isDisabled}
-    data-state={previewState} data-icon-only={composition === 'Somente ícone' || undefined}
+    data-state={previewState}
     className={('ds-tab ' + className).trim()} style={{...recipe, ...style}}>
-    {composition !== 'Texto' && <span className="ds-tab-icon" aria-hidden="true">
-      {['default', 'selected', 'disabled'].map(state => <img key={state} data-icon-state={state}
-        src={assetUrl('ds-tab-add-' + state + '.svg')} alt="" />)}
+    {composition === 'Ícone e texto' && <span className="ds-tab-icon" aria-hidden="true">
+      <span style={{maskImage: 'url(' + assetUrl('ds-tab-add-default.svg') + ')'}} />
     </span>}
-    {composition !== 'Somente ícone' && <span>{children}</span>}
+    <span>{children}</span>
   </button>;
 });
 

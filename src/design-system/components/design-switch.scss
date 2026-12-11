@@ -18,8 +18,8 @@
     transition: transform 300ms ease-in-out, width 300ms ease-in-out, height 300ms ease-in-out, background-color 300ms ease-in-out;
   }
   &::after {
-    content: ''; position: absolute; inset: 0; pointer-events: none; border-radius: inherit;
-    box-shadow: 0 0 0 4px color-mix(in srgb, var(--switch-focus) 40%, transparent);
+    content: ''; position: absolute; inset: -4px; pointer-events: none; border-radius: var(--switch-radius);
+    border: 1px solid var(--switch-focus);
     opacity: var(--switch-ring-opacity); transition: opacity 300ms ease-in-out;
   }
   &[data-checked='true'] {
@@ -52,6 +52,5 @@ html:not([data-input-mode]) .ds-switch:focus-visible { --switch-ring-opacity: 1;
   .ds-switch .ds-switch-track { background: Canvas; border: 1px solid ButtonText; }
   .ds-switch .ds-switch-thumb { background: ButtonText; box-shadow: none; }
   .ds-switch[data-checked='true'] .ds-switch-thumb { background: Highlight; }
-  .ds-switch:focus-visible { outline: 2px solid Highlight; outline-offset: 4px; }
-  .ds-switch::after { box-shadow: none; }
+  .ds-switch::after { border-color: Highlight; }
 }

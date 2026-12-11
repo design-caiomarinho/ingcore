@@ -12,7 +12,7 @@ const sections = [
   {label: 'Variações', target: 'variacoes'}, {label: 'Estados', target: 'estados'},
   {label: 'Orientações de uso', target: 'orientacoes'}, {label: 'Acessibilidade', target: 'acessibilidade'},
 ];
-const compositions: TabsComposition[] = ['Texto', 'Ícone e texto', 'Somente ícone'];
+const compositions: TabsComposition[] = ['Texto', 'Ícone e texto'];
 const descriptions: Record<TabsState, string> = {
   Default: 'Aba disponível para seleção.', Hover: 'Ponteiro sobre a aba.', Pressed: 'Aba durante o clique.',
   Focus: 'Foco durante o uso do teclado.', Disabled: 'Aba indisponível para seleção.',
@@ -85,12 +85,11 @@ export function Tabs() {
     </Section>
     <Section index={1}><p>Altere o tipo, a composição e o estado. Selecione uma aba na prévia para acompanhar a seleção e o movimento do indicador.</p><TabsExplorer /></Section>
     <Section index={2}>
-      <p>Container é o tipo padrão; Plain apresenta as abas sem contorno externo. As células podem apresentar texto, ícone e texto ou somente ícone.</p>
+      <p>Container é o tipo padrão; Plain apresenta as abas sem contorno externo. As células podem apresentar texto ou ícone e texto.</p>
       <div className="input-two-columns">
         <article className="input-card"><GroupSample /><h3>Container</h3><p>Reúne as abas dentro de um contorno.</p></article>
         <article className="input-card"><GroupSample variant="Plain" /><h3>Plain</h3><p>Apresenta as abas sem contorno externo.</p></article>
         <article className="input-card"><GroupSample composition="Ícone e texto" /><h3>Ícone e texto</h3><p>Acrescenta um símbolo ao texto da aba.</p></article>
-        <article className="input-card"><GroupSample composition="Somente ícone" /><h3>Somente ícone</h3><p>Preserva o nome acessível sem texto visível.</p></article>
       </div>
     </Section>
     <Section index={3}>
@@ -109,7 +108,7 @@ export function Tabs() {
     </div></Section>
     <Section index={5}><div className="input-two-columns">
       <article className="input-card"><h3>Navegação por teclado</h3><p>Use as setas para alternar abas e Home ou End para ir à primeira ou à última disponível.</p></article>
-      <article className="input-card"><h3>Nome e conteúdo associados</h3><p>Associe cada aba ao seu painel e forneça um nome acessível quando houver somente ícone.</p></article>
+      <article className="input-card"><h3>Nome e conteúdo associados</h3><p>Associe cada aba ao seu painel e mantenha o texto como nome acessível do controle.</p></article>
     </div></Section>
   </DocumentationPage>;
 }

@@ -1,0 +1,15 @@
+<svg width="10" height="10" viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g clip-path="url(#clip0_2154_4606)">
+<use xlink:href="#stroke0_2154_4606" fill="#666F7D"/>
+<mask id="stroke1_2154_4606" fill="white">
+<use xlink:href="#stroke0_2154_4606"/>
+</mask>
+<path d="M7.87149 0H9.39759L6.06426 3.83534L10 9.03614H6.90763L4.49799 5.88353L1.72691 9.03614H0.200803L3.7751 4.93976L0 0H3.17269L5.36145 2.89157L7.87149 0ZM7.32932 8.11245H8.17269L2.71084 0.863454H1.78715L7.32932 8.11245Z" stroke-width="1.25" stroke="#666F7D" mask="url(#stroke1_2154_4606)"/>
+</g>
+<defs>
+<clipPath id="clip0_2154_4606">
+<rect width="10" height="9.03614" fill="white"/>
+</clipPath>
+<path id="stroke0_2154_4606" d="M7.87149 0H9.39759L6.06426 3.83534L10 9.03614H6.90763L4.49799 5.88353L1.72691 9.03614H0.200803L3.7751 4.93976L0 0H3.17269L5.36145 2.89157L7.87149 0ZM7.32932 8.11245H8.17269L2.71084 0.863454H1.78715L7.32932 8.11245Z"/>
+</defs>
+</svg>

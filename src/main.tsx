@@ -6,6 +6,7 @@ import { Colors } from './portal/pages/Colors';
 import { Typography } from './portal/pages/Typography';
 import { Spacing } from './portal/pages/Spacing';
 import { Icons } from './portal/pages/Icons';
+import { Badges } from './portal/pages/Badges';
 import { Tabs } from './portal/pages/Tabs';
 import { Switches } from './portal/pages/Switches';
 import { Checkboxes } from './portal/pages/Checkboxes';
@@ -20,7 +21,7 @@ import './portal/styles/index.scss';
 import { appPath } from './portal/paths';
 
 const routePath = () => appPath(window.location.pathname);
-const routes = new Set(['/', '/home', '/cores', '/tipografia', '/espacamento', '/icones', '/arredondamento', '/bordas', '/elevacao', '/transparencia', '/button', '/input', '/select', '/checkbox', '/switch', '/tabs', '/configuracao']);
+const routes = new Set(['/', '/home', '/cores', '/tipografia', '/espacamento', '/icones', '/arredondamento', '/bordas', '/elevacao', '/transparencia', '/button', '/input', '/select', '/checkbox', '/switch', '/tabs', '/badge', '/configuracao']);
 function App() {
   const [path, setPath] = useState(routePath);
   useLayoutEffect(() => {
@@ -76,13 +77,13 @@ function App() {
     };
   }, []);
   useLayoutEffect(() => {
-    document.title = path === '/tabs' ? 'Tabs - IngCore' : path === '/switch' ? 'Switch - IngCore' : path === '/checkbox' ? 'Checkbox - IngCore' : path === '/select' ? 'Select - IngCore' : path === '/input' ? 'Input - IngCore' : path === '/button' ? 'Button - IngCore' : path === '/transparencia' ? 'Transparência e opacidade - IngCore' : path === '/elevacao' ? 'Elevação e sombras - IngCore' : path === '/bordas' ? 'Bordas - IngCore' : path === '/arredondamento' ? 'Arredondamento - IngCore' : path === '/icones' ? 'Ícones - IngCore' : path === '/espacamento' ? 'Espaçamento - IngCore' : path === '/home' ? 'IngCore - Design System' : path === '/tipografia' ? 'Tipografia - IngCore' : path === '/cores' ? 'Cores - IngCore' : 'Configuração - IngCore';
+    document.title = path === '/badge' ? 'Badge - IngCore' : path === '/tabs' ? 'Tabs - IngCore' : path === '/switch' ? 'Switch - IngCore' : path === '/checkbox' ? 'Checkbox - IngCore' : path === '/select' ? 'Select - IngCore' : path === '/input' ? 'Input - IngCore' : path === '/button' ? 'Button - IngCore' : path === '/transparencia' ? 'Transparência e opacidade - IngCore' : path === '/elevacao' ? 'Elevação e sombras - IngCore' : path === '/bordas' ? 'Bordas - IngCore' : path === '/arredondamento' ? 'Arredondamento - IngCore' : path === '/icones' ? 'Ícones - IngCore' : path === '/espacamento' ? 'Espaçamento - IngCore' : path === '/home' ? 'IngCore - Design System' : path === '/tipografia' ? 'Tipografia - IngCore' : path === '/cores' ? 'Cores - IngCore' : 'Configuração - IngCore';
     const anchor = window.location.hash.slice(1);
     const target = anchor ? document.getElementById(anchor) : null;
     if (target) target.scrollIntoView({ behavior: 'auto', block: 'start' });
     else window.scrollTo({ top: 0, left: 0, behavior: 'instant' });
   }, [path]);
-  return path === '/tabs' ? <Tabs /> : path === '/switch' ? <Switches /> : path === '/checkbox' ? <Checkboxes /> : path === '/select' ? <Selects /> : path === '/input' ? <Inputs /> : path === '/button' ? <Buttons /> : path === '/transparencia' ? <Transparency /> : path === '/elevacao' ? <Elevation /> : path === '/bordas' ? <Border /> : path === '/arredondamento' ? <Radius /> : path === '/icones' ? <Icons /> : path === '/espacamento' ? <Spacing /> : path === '/home' ? <Home /> : path === '/tipografia' ? <Typography /> : path === '/cores' ? <Colors /> : <TokenCatalog />;
+  return path === '/badge' ? <Badges /> : path === '/tabs' ? <Tabs /> : path === '/switch' ? <Switches /> : path === '/checkbox' ? <Checkboxes /> : path === '/select' ? <Selects /> : path === '/input' ? <Inputs /> : path === '/button' ? <Buttons /> : path === '/transparencia' ? <Transparency /> : path === '/elevacao' ? <Elevation /> : path === '/bordas' ? <Border /> : path === '/arredondamento' ? <Radius /> : path === '/icones' ? <Icons /> : path === '/espacamento' ? <Spacing /> : path === '/home' ? <Home /> : path === '/tipografia' ? <Typography /> : path === '/cores' ? <Colors /> : <TokenCatalog />;
 }
 
 // Aguarda as faces locais antes de exibir os textos, evitando a troca do fallback.

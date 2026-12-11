@@ -1,0 +1,20 @@
+.ds-badge {
+  --badge-size: 32px; --badge-radius: var(--badge-radius-medium);
+  position: relative; display: inline-flex; align-items: center; justify-content: center; flex: none;
+  width: var(--badge-size); height: var(--badge-size); padding: 0; border: 0; border-radius: var(--badge-radius);
+  background: var(--badge-surface); color: var(--badge-content); cursor: pointer; appearance: none; outline: none;
+  transition: background-color 300ms ease-in-out, color 300ms ease-in-out, width 300ms ease-in-out, height 300ms ease-in-out, border-radius 300ms ease-in-out, opacity 300ms ease-in-out;
+  &[data-size='Small'] { --badge-size: 16px; --badge-radius: var(--badge-radius-small); }
+  &[data-category='Status'], &[data-state='Enabled'], &[data-state='Focus'] { background: var(--badge-accent); color: var(--badge-on-brand); }
+  &::after { content: ''; position: absolute; inset: -4px; pointer-events: none; border: 1px solid var(--badge-focus); border-radius: calc(var(--badge-radius) + 4px); opacity: 0; transition: opacity 300ms ease-in-out, border-radius 300ms ease-in-out; }
+  &[data-state='Focus']:not(:disabled)::after { opacity: 1; }
+  &:disabled { background: var(--badge-disabled); color: var(--badge-disabled-content); opacity: .6; cursor: not-allowed; }
+  .ds-badge-symbol { position: relative; display: block; flex: none; margin: 0; width: var(--badge-icon-width); height: var(--badge-icon-height); background: currentColor; mask-repeat: no-repeat; mask-position: center; mask-size: contain; transition: width 300ms ease-in-out, height 300ms ease-in-out; pointer-events: none; }
+  .ds-badge-symbol img { display: none; }
+}
+html[data-input-mode='keyboard'] .ds-badge:focus-visible,
+html:not([data-input-mode]) .ds-badge:focus-visible { background: var(--badge-accent); color: var(--badge-on-brand); }
+html[data-input-mode='keyboard'] .ds-badge:focus-visible::after,
+html:not([data-input-mode]) .ds-badge:focus-visible::after { opacity: 1; }
+@media (prefers-reduced-motion: reduce) { .ds-badge, .ds-badge::after, .ds-badge .ds-badge-symbol { transition: none; } }
+@media (forced-colors: active) { .ds-badge { border: 1px solid ButtonText; } .ds-badge::after { border-color: Highlight; } }

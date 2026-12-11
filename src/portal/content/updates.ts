@@ -10,6 +10,14 @@ type Update = {
 /** Histórico editorial das páginas e conteúdos do Design System. Componentes e ajustes internos do portal não entram neste histórico. */
 export const updates: Update[] = [
   {
+    id: 'badge-componente',
+    date: '2026-12-11',
+    title: 'Badge',
+    status: 'Novo',
+    description: 'Canais, status e estados de Badge, com prévia interativa e exemplos de uso para copiar.',
+    href: '/badge',
+  },
+  {
     id: 'tabs-componente',
     date: '2026-12-11',
     title: 'Tabs',
